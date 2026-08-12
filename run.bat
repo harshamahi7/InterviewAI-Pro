@@ -1,8 +1,8 @@
 @echo off
 title InterviewAI Pro Launcher
-echo ===================================================="
+echo ====================================================
 echo  Starting InterviewAI Pro Platform...
-echo ===================================================="
+echo ====================================================
 
 set NODE_PATH="C:\Users\yashw\AppData\Local\ms-playwright-go\1.57.0\node.exe"
 
